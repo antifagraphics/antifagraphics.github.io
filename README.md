@@ -1,13 +1,14 @@
 # Antifa Graphics Archive
 
 Download the **high-resolution files** here and do whatever you want with them. You can use the files and print them yourself or even edit and redistribute them.
-**Anti-Copyright! Reprint freely, in any manner desired, even without naming the source.**
+Anti-Copyright! Reprint freely, in any manner desired, even without naming the source. **Some images may be subject to specific licenses; please check before using them.**
 
 **To submit artwork:** Click [here](https://tally.so/r/31DW4M) to submit your own work.
 
 
 ## Overview list
 
+* [Reptiles against Fascism](#reptiles-against-fascism) (Poster)
 * [jusqu'ici tout va bien](#jusquici-tout-va-bien) (Poster)
 * [Crush ICE](#crush-ice) (Poster)
 * [Soft Bodies](#soft-bodies) (Game/ Zine)
@@ -77,13 +78,23 @@ Download the **high-resolution files** here and do whatever you want with them. 
 
 ## Content
 
+### REPTILES AGAINST FASCISM
+made by [Nyanndrea](https://www.instagram.com/nyanndrea/)
+![Reptiles against Fascism](files/reptiles-against-fascism/reptiles-against-fascism-v1-thumb.png)
+[Download PNG](https://github.com/antifagraphics/antifagraphics.github.io/raw/main/files/reptiles-against-fascism/reptiles-against-fascism-v1.png), License: CC0 1.0 Universal (No Copyright), Original size: 148 x 210 mm, 300dpi
+
+![Reptiles against Fascism](files/reptiles-against-fascism/reptiles-against-fascism-v2-thumb.png)
+[Download PNG](https://github.com/antifagraphics/antifagraphics.github.io/raw/main/files/reptiles-against-fascism/reptiles-against-fascism-v2.png), License: CC0 1.0 Universal (No Copyright), Original size: 148 x 210 mm, 300dpi
+
+![Reptiles against Fascism](files/reptiles-against-fascism/reptiles-against-fascism-v3-thumb.png)
+[Download PNG](https://github.com/antifagraphics/antifagraphics.github.io/raw/main/files/reptiles-against-fascism/reptiles-against-fascism-v3.png), License: CC0 1.0 Universal (No Copyright), Original size: 148 x 210 mm, 300dpi
+
 ### jusqu'ici tout va bien
 made by [Vincenzo Zucco](https://readymag.website/u2971172531/6563521/)
 ![jusqu'ici tout va bien](files/jusquici-tout-va-bien/jusquici-tout-va-bien-thumb.png)
 [Download PDF](https://github.com/antifagraphics/antifagraphics.github.io/raw/main/files/jusquici-tout-va-bien/jusquici-tout-va-bien.pdf), License: Creative Commons Attribution-ShareAlike 4.0, Original size: 297 x 420 mm, 300dpi
 
 ### Crush ICE
-made by [2084](https://instagram.com/the_year_2084)
 ![Crush ICE](files/crush-ice/crush-ice-red-thumb.png)
 [Download JPG](https://github.com/antifagraphics/antifagraphics.github.io/raw/main/files/crush-ice/crush-ice-red.jpg), [Download PDF](https://github.com/antifagraphics/antifagraphics.github.io/raw/main/files/crush-ice/crush-ice-red.pdf) Original size: 420 x 594 mm (with 3 mm bleed), 300dpi
 
